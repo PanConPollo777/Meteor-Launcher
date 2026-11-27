@@ -9,7 +9,7 @@
       "version": "1.0.0",
       "address": "mysticplains102.mcsh.gg",
       "minecraftVersion": "1.21.1",
-      "mainServer": true,
+      "mainServer": false,
       "autoconnect": true,
       "modules": [
         {
