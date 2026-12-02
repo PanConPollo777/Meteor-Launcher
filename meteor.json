@@ -7,7 +7,7 @@
       "description": "asd",
       "icon": "https://github.com/PanConPollo777/Meteor-Launcher/releases/download/distribution-v1.0.0/papusafio-logo-server.png",
       "version": "1.0.0",
-      "address": "mysticplains102.mcsh.gg",
+      "address": "199.127.62.45:25750",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
       "autoconnect": true,
