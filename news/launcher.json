@@ -11,6 +11,12 @@
       "date": "2026-12-02",
       "author": "PanConPollo",
       "content": "<p>/ Falla en la descarga de Mods <br>/ El Usuario aparece sin cuenta <br>/ Y nueva pestaña en la Configuracion (Java)</p>"
+    },
+    {
+      "title": "Versión 26.2.0: Launcher",
+      "date": "2026-10-04",
+      "author": "PanConPollo",
+      "content": "<p>/ Nuevo apartado de noticias del Launcher <br>/ Apartado funcional de las noticias del Server <br>/ Musica activable y desactivable <br>/ Poder cargar Skins desde el Launcher (Pueden ser Personalizadas)</p>"
     }
   ]
 }
