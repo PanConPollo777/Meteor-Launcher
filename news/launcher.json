@@ -1,0 +1,16 @@
+{
+  "articles": [
+    {
+      "title": "Versión 26.1.0: Launcher",
+      "date": "2026-10-04",
+      "author": "PanConPollo",
+      "content": "<p>/ Creacion del Launcher / Capacidad de leer mods sin necesidad de descargarlos a mano / Servers personalizados</p>"
+    },
+    {
+      "title": "Versión 26.1.1: Arreglo de Bugs",
+      "date": "2026-12-02",
+      "author": "PanConPollo",
+      "content": "<p>/ Falla en la descarga de Mods / El Usuario aparece sin cuenta / Y nueva pestaña en la Configuracion (Java)</p>"
+    }
+  ]
+}
